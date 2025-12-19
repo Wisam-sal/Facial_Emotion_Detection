@@ -1,0 +1,13 @@
+numpy
+matplotlib
+seaborn
+opencv-python
+torch
+torchvision
+timm
+kornia
+scikit-learn
+pip install timm torch torchvision
+pip install kornia
+pip install kaggle 
+pip install python-dotenv
